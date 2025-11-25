@@ -1,0 +1,101 @@
+body{
+    font-family: Arial,sans-serif;
+    background-color: #f4f4f4;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0;
+    padding: 0;
+}
+
+/* for dark mode  */
+.dark-mode{
+    background-color: #222;
+    color: #f4f4f4;
+}
+
+.container{
+    max-width: 500px;
+    background-color: #fff;
+    color: #333;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+
+    margin: auto;
+    padding: 20px;
+}
+
+/* for dark mode  */
+.dark-mode .container{
+    background-color: #444;
+    color: #f4f4f4;
+}
+
+.options button{
+    width: 100%;
+    display: block;
+    background-color: #e3e3e3;
+    font-size: 1rem;
+    border: none;
+    border-radius: 150px 0 150px 0;
+
+    margin: 10px 0;
+    padding: 10px;
+
+    cursor: pointer;
+}
+
+.options button:hover{
+    background-color: #333;
+    color:#fff;
+    transform: scale(1.1);
+}
+
+/* for dark mode  */
+.dark-mode .options button{
+    background-color: #666;
+    color: #fff;
+}
+
+.correct{
+    background-color: steelblue !important;
+    color: #fff !important;
+}
+
+.wrong{
+    background-color: red !important;
+    color: #fff !important;
+}
+
+.nextbtn{
+    font-size: 16px;
+    cursor: pointer;
+
+    margin-top: 10px;
+    padding: 5px 15px;
+
+    display: none;
+}
+
+/* for dark mode  */
+.dark-mode .nextbtn,
+.dark-mode #result button{
+    background-color: #888;
+    color: #fff;
+    border: none;
+}
+
+#result{
+    display: none;
+}
+
+#result button{
+    font-size: 16px;
+    cursor: pointer;
+
+    margin-top: 15px;
+    padding: 8px 17px;
+}

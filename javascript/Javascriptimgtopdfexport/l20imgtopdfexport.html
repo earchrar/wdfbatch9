@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image to PDF Export</title>
+    <link href="./l20imgtopdfexport.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+
+    <div class="container">
+
+        <img src="./upload.png" id="display" class="display" alt="display" />
+
+        <div class="btncontainer">
+
+            <label class="uploadbtn">
+                Upload Image
+                <input type="file" name="fileinput" id="fileinput" class="fileinput" accept=".png,.jpg,.jpeg,.webp" />
+            </label>
+
+            <button class="downloadbtn" onclick="pdfloader()">Download PDF</button>
+
+        </div>
+
+    </div>
+
+
+    <script src="./libs/jspdf/dist/jspdf.umd.min.js" type="text/javascript"></script>
+    <script src="./l20imgtopdfexport.js" type="text/javascript"></script>
+    
+</body>
+</html>
+
+<!-- github.com/mrrio/jspdf
+    https://github.com/parallax/jsPDF 
+-->
